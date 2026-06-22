@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <app-navbar></app-navbar>
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+            <h2 class="text-center mb-0">Employee List</h2>
+        </div>
+
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover table-striped align-middle text-center">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Mobile No</th>
+                            <th>Gender</th>
+                            <th>Address</th>
+                            <th>Department</th>
+                            <th>Salary</th>
+                            <th>Profile Picture</th>
+                            <th>DOB</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @for(emp of employees; track emp.id){
+                        <tr>
+                            <td>{{emp.id}}</td>
+                            <td>{{emp.name}}</td>
+                            <td>{{emp.email}}</td>
+                            <td>{{emp.mobileNo}}</td>
+                            <td>{{emp.gender}}</td>
+                            <td>{{emp.address}}</td>
+                            <td>{{emp.dep}}</td>
+                            <td>₹{{emp.salary}}</td>
+
+                            <td>
+                                <img
+                                    src="http://localhost:8080/employee/get/{{emp.profilePicture}}"
+                                    alt="Profile"
+                                    class="rounded-circle border"
+                                    width="60"
+                                    height="60">
+                            </td>
+
+                            <td>{{emp.dob}}</td>
+                            <td> <button (click)="gotoUpdatePage(emp.id)">Update</button></td>
+                        </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="btn-container">
+                <button class="btn btn-warning" (click)="priviousPage()">
+                    Previous Page
+                </button>
+
+                <button class="btn btn-success" (click)="nextPage()">
+                    Next Page
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

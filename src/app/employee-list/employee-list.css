@@ -1,0 +1,109 @@
+/* Page Styling */
+body {
+    background-color: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #0d6efd;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+/* Table Styling */
+table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background-color: #0d6efd;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Alternate Rows */
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tr:hover {
+    background-color: #e9f2ff;
+    transition: 0.3s;
+}
+
+/* Profile Image */
+img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #0d6efd;
+    object-fit: cover;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin: 20px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Previous Button */
+button:first-of-type {
+    background-color: #ffc107;
+    color: black;
+}
+
+/* Next Button */
+button:last-of-type {
+    background-color: #198754;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Button Container */
+body > br + button {
+    margin-left: 42%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    table {
+        font-size: 12px;
+    }
+
+    img {
+        width: 40px;
+        height: 40px;
+    }
+
+    button {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
+a{
+    color:white;
+    background-color:black;
+    border:1px solid black;
+    padding:8px 15px;
+    text-decoration: none;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <app-navbar></app-navbar>
+    <h1>Update Employee...</h1>
+    <input type="text" placeholder="Enter Name..."[(ngModel)]="employee.Employee.name"/>
+    <input type="text" placeholder="Enter Email..."[(ngModel)]="employee.Employee.email"/>
+    <input type="text" placeholder="Enter MobileNo..."[(ngModel)]="employee.Employee.mobileNo"/>
+    <input type="text" placeholder="Enter Dep..."[(ngModel)]="employee.Employee.dep"/>
+    <input type="text" placeholder="Enter DOB..."[(ngModel)]="employee.Employee.dob"/>
+    <input type="text" placeholder="Enter Gender..."[(ngModel)]="employee.Employee.gender"/>
+    <input type="text" placeholder="Enter Address..."[(ngModel)]="employee.Employee.address"/>
+    <img 
+    width="150px"
+    height="150px"
+    src="http://localhost:8080/employee/get/{{employee.Employee.profilePicture}}" alt=""/>
+    <input type="file"
+    (change) ="onFileChange($event)"/>
+    <button (click)="updateEmployee()">Update Employee</button>
+    
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <app-navbar></app-navbar>
+    <h1>Register Employee...</h1>
+    <input type="text" placeholder="Enter Name..."[(ngModel)]="employee.name"/>
+    <input type="text" placeholder="Enter Email..."[(ngModel)]="employee.email"/>
+    <input type="text" placeholder="Enter MobileNo..."[(ngModel)]="employee.mobileNo"/>
+    <input type="text" placeholder="Enter Dep..."[(ngModel)]="employee.dep"/>
+    <input type="text" placeholder="Enter DOB..."[(ngModel)]="employee.dob"/>
+    <input type="text" placeholder="Enter Gender..."[(ngModel)]="employee.gender"/>
+    <input type="text" placeholder="Enter Address..."[(ngModel)]="employee.address"/>
+    <input type="file"
+    (change) ="onFileChange($event)"/>
+    <button (click)="saveEmployee()">Register Employee</button>
+    
+</body>
+</html>

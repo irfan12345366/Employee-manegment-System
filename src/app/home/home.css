@@ -1,0 +1,61 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.home-container{
+    height: 100vh;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-container h1{
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.home-container p{
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.button-group{
+    display: flex;
+    gap: 20px;
+}
+
+.btn{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: white;
+}
+
+.register-btn{
+    background-color: #28a745;
+}
+
+.register-btn:hover{
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+.employee-btn{
+    background-color: #007bff;
+}
+
+.employee-btn:hover{
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
